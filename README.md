@@ -7,15 +7,10 @@ A data analysis project exploring how crypto market sentiment (Fear & Greed Inde
 ## 📁 Repository Structure
 
 ```
-├── analysis.ipynb               # Main Jupyter Notebook (full analysis)
+├── trader-behaviour-analysis.ipynb               # Main Jupyter Notebook (full analysis)
 ├── fear_greed_index.csv         # Fear & Greed Index dataset (2018–2025)
 ├── README.md                    # This file
 ├── WRITEUP.md                   # 1-page methodology + insights summary
-└── charts/
-    ├── q1_performance_by_sentiment.png
-    ├── q2_behavior_by_sentiment.png
-    ├── q3_trader_segments.png
-    └── dashboard_summary.png
 ```
 
 ---
